@@ -1,0 +1,10 @@
+# the encrypted biometric search under BGV on the NVIDIA GeForce RTX 4050 Laptop, 26 November 2026: 524,288 templates of 128
+# numbers (64 blocks of 8,192), three queries; the times in ms (offline: the gallery's preparation, once)
+run	offline	client	server	decryption	checks
+1	406.760	5.250	87.640	2.560	{'wrong_answers': '0', 'templates': '524288', 'matches_in_clear': '1', 'planted_answer': '666099', 'noise_bits': '31.71907997'}
+2	454.580	5.390	102.620	2.350	{'wrong_answers': '0', 'templates': '524288', 'matches_in_clear': '1', 'planted_answer': '666099', 'noise_bits': '31.71907997'}
+3	462.830	4.820	110.650	2.350	{'wrong_answers': '0', 'templates': '524288', 'matches_in_clear': '1', 'planted_answer': '666099', 'noise_bits': '31.71907997'}
+# offline: median 454.580 ms (406.760-462.830)
+# client: median 5.250 ms (4.820-5.390)
+# server: median 102.620 ms (87.640-110.650)
+# decryption: median 2.350 ms (2.350-2.560)

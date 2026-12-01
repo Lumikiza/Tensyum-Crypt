@@ -1,0 +1,19 @@
+# the documents' encrypted search on the laptop's processor, 1 December 2026: 128 chunks of five texts and of enwik8 embedded
+# by Qwen3-Embedding-0.6B written in Tensyum, five questions encrypted; under BGV. The lines naming the arrays loaded and the
+# program's steps are left out; a saved file is named without its folder.
+#
+device: the Tensyum CPU engine — 16 threads, rows at 8 (AVX2) floats an instruction
+wrong_answers: 5 measurements | first 0 | last 0 | min 0 | max 0
+templates: 5 measurements | first 8192 | last 8192 | min 8192 | max 8192
+matches_in_clear: 5 measurements | first 0 | last 0 | min 0 | max 0
+planted_answer: 5 measurements | first 10525 | last 7055 | min 7055 | max 12755
+noise_bits: 5 measurements | first 31.64988708 | last 31.62337112 | min 31.35340309 | max 31.64988708
+top_answer: 5 measurements | first 10525 | last 7055 | min 7055 | max 12755
+answers_sum: 5 measurements | first 562497 | last 538115 | min 232860 | max 562497
+saved answers.csv
+saved wrongs.csv
+saved ranks.csv
+saved ties.csv
+saved impostors.csv
+saved matches.csv
+746 kernel runs, 612.0 M pixels updated in 1656.1 ms (370 Mpx/s), 50 measurements

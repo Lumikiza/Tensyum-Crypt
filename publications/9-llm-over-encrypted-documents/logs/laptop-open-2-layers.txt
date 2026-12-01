@@ -1,0 +1,10 @@
+# gpt-oss-120b, open: the first 2 layers on the laptop's processor, 1 December 2026, one document, 16 tokens (5 of its prompt). Its outputs: token ids SHA-256 fdc464c433d8dcbb38941743d85b6d718eba4335749403354ff5685594029214, logits' series SHA-256 ba565d67dc13283c757f29701f138a9fe1a530609ff1f559ad22f4d80ce0c1ae.
+# Kept: the device, the saved files (no folder), the blocks' check, the time and the memory; the rest left out.
+#
+device: the Tensyum CPU engine — 16 threads, rows at 8 (AVX2) floats an instruction
+saved ids.npy
+saved logits.csv
+865 kernel runs, 5.9 M pixels updated in 576.2 ms (10 Mpx/s), 16 measurements
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.96
+	Maximum resident set size (kbytes): 14218860
+	Exit status: 0

@@ -1,0 +1,9 @@
+# gpt-oss-120b, encrypted: the first layer on one machine of the hive (AMD EPYC 9V74, 8 virtual cores, 64 GB), 1 December 2026, one document, 2 tokens. Its outputs: token ids SHA-256 bfea4d34bb33bf20ad7dfe6ef27711c2205bbc80ca9704388fa1ab16c3572345, logits' series SHA-256 23dc498188294b3be86cec2f7c3ee9b1ccf7c71d6af8e8f78885530c076457cb.
+# Kept: the device, the saved files (no folder), the blocks' check, the time and the memory; the rest left out.
+#
+device: the Tensyum CPU engine — 8 threads, rows at 8 (AVX2) floats an instruction
+saved ids.npy
+saved logits.csv
+outside = 0
+1842 kernel runs, 13882.1 M pixels updated in 31589.7 ms (439 Mpx/s), 3 measurements
+wall 62.94 s, maxrss 12517700 kB

@@ -1,0 +1,8 @@
+# OpenFHE's BGV on the same laptop's processor (Intel Core i7-13620H, 16 threads), 26 November 2026, the same search
+== openfhe nb=64
+the context in 6 ms
+the keys in 9 ms
+OpenFHE BGV: ring dimension 8192, log2 Q 97.0 bits in 3 primes, plaintext modulus 8519681
+the gallery: 524288 templates of 128 numbers encrypted in 15474 ms
+3 queries against 524288 templates: the server 1300.2 ms a query (median; 1283.1 to 1301.6), the client's encryption 222.8 ms, the decryption 3.4 ms; wrong scores 0 of 1572864
+exit 0
